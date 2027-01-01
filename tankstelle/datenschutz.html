@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Datenschutzerklärung — Tankstelle (reincode-de)</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="../index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>reincode-de</span>
+      </a>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <a href="../index.html">Startseite</a>
+        <a href="./datenschutz.html" aria-current="page">Datenschutz</a>
+        <a href="../impressum.html">Impressum</a>
+      </nav>
+    </header>
+
+    <main class="card">
+      <span class="badge">DSGVO · Stand: Januar 2027</span>
+      <h1>Datenschutzerklärung für die Android-App „Tankstelle“</h1>
+      <p class="muted">
+        Der Schutz Ihrer personenbezogenen Daten ist uns wichtig. Nachfolgend informieren wir Sie transparent darüber, welche Daten bei der Nutzung der Android-App „Tankstelle“ verarbeitet werden.
+      </p>
+
+      <h2>1. Verantwortlicher (Art. 13 Abs. 1 lit. a DSGVO)</h2>
+      <div class="box">
+        <p><strong>reincode-de</strong></p>
+        <p>Berlin, Deutschland</p>
+        <p>E-Mail: <a href="mailto:tankenlivetracker@gmail.com">tankenlivetracker@gmail.com</a></p>
+      </div>
+
+      <h2>2. Grundsatz: Keine Werbung, kein Tracking, keine eigenen Server</h2>
+      <p>
+        Die App „Tankstelle“ ist bewusst datensparsam entwickelt:
+      </p>
+      <ul>
+        <li><strong>Keine Werbung</strong> und keine Werbe-IDs.</li>
+        <li><strong>Keine Analyse-, Crash- oder Tracking-SDKs</strong> (z. B. kein Firebase, kein Google Analytics).</li>
+        <li><strong>Keine Google Play Services</strong> (weder für Standortabfragen noch für Karten).</li>
+        <li><strong>Keine Benutzerkonten</strong> und <strong>kein eigener Entwickler-Server</strong>: Es findet keine Speicherung oder Auswertung Ihrer Daten durch reincode-de statt.</li>
+      </ul>
+
+      <h2>3. Lokale Speicherung auf Ihrem Gerät</h2>
+      <p>
+        Folgende Einstellungen und Inhalte werden ausschließlich lokal im privaten App-Speicher Ihres Smartphones abgelegt und nicht an uns übertragen:
+      </p>
+      <ul>
+        <li><strong>Favoriten (Room-Datenbank / SQLite):</strong> Von Ihnen als Favorit markierte Tankstellen (Tankstellen-ID, Name, Marke, Adresse, Koordinaten und Speicherzeitpunkt).</li>
+        <li><strong>App-Einstellungen &amp; optionales Fahrzeugprofil (Jetpack DataStore):</strong> Zuletzt gewählte Kraftstoffsorte (E10, E5 oder Diesel), Design-Modus (System, Hell oder Dunkel) sowie optional eingegebene Fahrzeugdaten (Tankvolumen in Litern, Durchschnittsverbrauch in L/100 km, Standard-Kraftstoff) zur Berechnung der Netto-Ersparnis.</li>
+      </ul>
+      <p>
+        Sie können diese lokalen Daten jederzeit löschen, indem Sie Favoriten entfernen, die App-Daten in den Android-Systemeinstellungen löschen oder die App deinstallieren.
+      </p>
+
+      <h2>4. Externe Dienste und Datenübermittlung bei Nutzung</h2>
+      <p>
+        Wenn Sie die Karte verschieben, Preise aktualisieren, nach einem Ort suchen oder eine Route berechnen, stellt die App direkte HTTPS-Anfragen an folgende unabhängige Drittanbieter. Dabei werden technisch bedingt Ihre <strong>IP-Adresse</strong>, übliche HTTP-Header (z. B. <code>User-Agent</code>) sowie die jeweils angeforderten Parameter (z. B. Kartenkoordinaten, Suchbegriff oder Tankstellen-ID) an den jeweiligen Anbieter übertragen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der angeforderten App-Funktion) bzw. Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer funktionsfähigen Kraftstoff- und Routenauskunft).
+      </p>
+
+      <ul>
+        <li>
+          <strong>Tankerkönig API (Kraftstoffpreise &amp; Öffnungszeiten):</strong><br />
+          Endpunkte unter <code>https://creativecommons.tankerkoenig.de/json/</code> (<code>list.php</code>, <code>detail.php</code>, <code>prices.php</code>) zur Abfrage amtlicher MTS-K-Kraftstoffpreise in Deutschland (Lizenz: CC BY 4.0). Übermittelt werden Kartenmittelpunkt und Suchradius (max. 25 km) bzw. ausgewählte Tankstellen-IDs.
+        </li>
+        <li>
+          <strong>OpenFreeMap / OpenStreetMap (Vektor-Kartenkacheln):</strong><br />
+          Endpunkte unter <code>https://tiles.openfreemap.org/</code> zum Laden der Kartenstile und Vektor-Kacheln für den sichtbaren Kartenausschnitt.
+        </li>
+        <li>
+          <strong>Komoot Photon (Orts- und Postleitzahlensuche):</strong><br />
+          Endpunkt <code>https://photon.komoot.io/api/</code>, ausschließlich wenn Sie aktiv Text in das Suchfeld eingeben. Übermittelt werden Ihre Suchanfrage (eingeschränkt auf Deutschland) sowie optional die Koordinaten des aktuellen Kartenausschnitts zur besseren Sortierung.
+        </li>
+        <li>
+          <strong>OSRM (Routenberechnung):</strong><br />
+          Endpunkt <code>https://router.project-osrm.org/route/v1/driving/</code>, ausschließlich wenn Sie bei einer Tankstelle auf „Route“ tippen. Übermittelt werden Start- und Zielkoordinaten zur Berechnung der Fahrtroute und Abbiegehinweise.
+        </li>
+      </ul>
+
+      <p>
+        Wenn Sie optional auf „Extern“, „Impressum“, „Datenschutzerklärung“ oder Quellen-Links tippen, öffnet Android die jeweilige Adresse bzw. einen <code>geo:</code>-Intent in der von Ihnen gewählten Dritt-App (z. B. Karten-App oder Webbrowser).
+      </p>
+
+      <h2>5. Verwendete Android-Berechtigungen</h2>
+      <ul>
+        <li><strong>INTERNET:</strong> Erforderlich zum Abrufen von Live-Preisen, Kartenkacheln, Suchergebnissen und Routen.</li>
+        <li><strong>ACCESS_COARSE_LOCATION &amp; ACCESS_FINE_LOCATION (optional):</strong> Dient ausschließlich dazu, die Karte auf Ihren Standort zu zentrieren, reale Entfernungen zu Tankstellen anzuzeigen und während der aktiven In-App-Navigation den Standortverlauf zu verfolgen. Die Standortabfrage erfolgt rein über die Android-System-API (<code>android.location.LocationManager</code>) und nur, solange sich die App im Vordergrund befindet. Bei Ablehnung der Berechtigung wird standardmäßig das Zentrum von Berlin angezeigt, ohne dass Standortdaten erhoben werden.</li>
+      </ul>
+
+      <h2>6. Ihre Rechte nach der DSGVO</h2>
+      <p>
+        Ihnen stehen bei Vorliegen der gesetzlichen Voraussetzungen folgende Rechte gegenüber dem Verantwortlichen zu:
+      </p>
+      <ul>
+        <li>Recht auf Auskunft über verarbeitete personenbezogene Daten (Art. 15 DSGVO),</li>
+        <li>Recht auf Berichtigung (Art. 16 DSGVO), Löschung (Art. 17 DSGVO) und Einschränkung der Verarbeitung (Art. 18 DSGVO),</li>
+        <li>Recht auf Datenübertragbarkeit (Art. 20 DSGVO),</li>
+        <li>Recht auf Widerspruch gegen die Verarbeitung (Art. 21 DSGVO),</li>
+        <li>Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde (Art. 77 DSGVO), z. B. bei der Berliner Beauftragten für Datenschutz und Informationsfreiheit oder der Aufsichtsbehörde Ihres Wohnorts.</li>
+      </ul>
+      <p class="muted">
+        Hinweis: Da reincode-de selbst keine personenbezogenen Daten auf eigenen Servern speichert, können wir bei Anfragen in der Regel nur bestätigen, dass bei uns keine Daten vorliegen.
+      </p>
+
+      <h2>7. Aktualität und Änderungen</h2>
+      <p>
+        Wir behalten uns vor, diese Datenschutzerklärung bei Weiterentwicklung der App oder Änderung gesetzlicher Vorgaben anzupassen. Stand dieser Erklärung: <strong>Januar 2027</strong>.
+      </p>
+    </main>
+
+    <footer class="footer">
+      <span>© 2027 reincode-de · Berlin, Deutschland</span>
+      <span><a href="../impressum.html">Impressum</a></span>
+    </footer>
+  </div>
+</body>
+</html>
