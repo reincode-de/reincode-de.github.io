@@ -50,8 +50,8 @@
         Folgende Einstellungen und Inhalte werden ausschließlich lokal im privaten App-Speicher Ihres Smartphones abgelegt und nicht an uns übertragen:
       </p>
       <ul>
-        <li><strong>Favoriten (Room-Datenbank / SQLite):</strong> Von Ihnen als Favorit markierte Tankstellen (Tankstellen-ID, Name, Marke, Adresse, Koordinaten und Speicherzeitpunkt).</li>
-        <li><strong>App-Einstellungen &amp; optionales Fahrzeugprofil (Jetpack DataStore):</strong> Zuletzt gewählte Kraftstoffsorte (E10, E5 oder Diesel), Design-Modus (System, Hell oder Dunkel) sowie optional eingegebene Fahrzeugdaten (Tankvolumen in Litern, Durchschnittsverbrauch in L/100 km, Standard-Kraftstoff) zur Berechnung der Netto-Ersparnis.</li>
+        <li><strong>Favoriten &amp; Tankbuch (Room-Datenbank / SQLite):</strong> Von Ihnen als Favorit markierte Tankstellen (Tankstellen-ID, Name, Marke, Adresse, Koordinaten und Speicherzeitpunkt) sowie optional erfasste Tankvorgänge im Tankbuch (Datum, Tankstellenname, Kraftstoffsorte, Liter, Preis, Kilometerstand).</li>
+        <li><strong>App-Einstellungen, Preisalarm &amp; optionales Fahrzeugprofil (Jetpack DataStore):</strong> Zuletzt gewählte Kraftstoffsorte (E10, E5 oder Diesel), Design-Modus (System, Hell oder Dunkel), Filterpräferenzen, Preisalarm-Schwellenwert sowie optional eingegebene Fahrzeugdaten (Tankvolumen in Litern, Durchschnittsverbrauch in L/100 km, Standard-Kraftstoff) zur Berechnung der Netto-Ersparnis.</li>
       </ul>
       <p>
         Sie können diese lokalen Daten jederzeit löschen, indem Sie Favoriten entfernen, die App-Daten in den Android-Systemeinstellungen löschen oder die App deinstallieren.
@@ -89,6 +89,7 @@
       <ul>
         <li><strong>INTERNET:</strong> Erforderlich zum Abrufen von Live-Preisen, Kartenkacheln, Suchergebnissen und Routen.</li>
         <li><strong>ACCESS_COARSE_LOCATION &amp; ACCESS_FINE_LOCATION (optional):</strong> Dient ausschließlich dazu, die Karte auf Ihren Standort zu zentrieren, reale Entfernungen zu Tankstellen anzuzeigen und während der aktiven In-App-Navigation den Standortverlauf zu verfolgen. Die Standortabfrage erfolgt rein über die Android-System-API (<code>android.location.LocationManager</code>) und nur, solange sich die App im Vordergrund befindet. Bei Ablehnung der Berechtigung wird standardmäßig das Zentrum von Berlin angezeigt, ohne dass Standortdaten erhoben werden.</li>
+        <li><strong>POST_NOTIFICATIONS (optional, ab Android 13):</strong> Wird ausschließlich dann angefordert, wenn Sie den lokalen Preisalarm für Favoriten aktivieren, um Sie bei Erreichen Ihres Zielpreises lokal auf dem Gerät zu benachrichtigen. Es werden keine Push-Dienste (kein FCM) verwendet.</li>
       </ul>
 
       <h2>6. Ihre Rechte nach der DSGVO</h2>
